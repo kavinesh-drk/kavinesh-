@@ -1,0 +1,121 @@
+{
+  "fields": [
+    {
+      "field_id": "FULL-NAME",
+      "category": "Contact Information",
+      "status": "FOUND",
+      "value": "Jane Doe",
+      "evidence": "Jane Doe",
+      "source_section": "UNMAPPED"
+    },
+    {
+      "field_id": "EMAIL",
+      "category": "Contact Information",
+      "status": "FOUND",
+      "value": "jane.doe@example.com",
+      "evidence": "Email: jane.doe@example.com | Phone: 555-0199 | Location: San Francisco, CA",
+      "source_section": "UNMAPPED"
+    },
+    {
+      "field_id": "PHONE",
+      "category": "Contact Information",
+      "status": "FOUND",
+      "value": "555-0199",
+      "evidence": "Email: jane.doe@example.com | Phone: 555-0199 | Location: San Francisco, CA",
+      "source_section": "UNMAPPED"
+    },
+    {
+      "field_id": "LINKEDIN",
+      "category": "Contact Information",
+      "status": "FOUND",
+      "value": "https://linkedin.com/in/janedoe",
+      "evidence": "LinkedIn: https://linkedin.com/in/janedoe",
+      "source_section": "UNMAPPED"
+    },
+    {
+      "field_id": "HIGHEST-DEGREE",
+      "category": "Education",
+      "status": "FOUND",
+      "value": "Master's degree (Grad: 2022)",
+      "evidence": "M.S. in Computer Science - Stanford University (Graduation: 2022)",
+      "source_section": "EDUCATION"
+    },
+    {
+      "field_id": "RECENT-JOB",
+      "category": "Experience",
+      "status": "FOUND",
+      "value": "Software Engineer - TechCorp Inc. (2022 - Present)",
+      "evidence": "Software Engineer - TechCorp Inc. (2022 - Present)",
+      "source_section": "EXPERIENCE"
+    },
+    {
+      "field_id": "LOCATION",
+      "category": "Contact Information",
+      "status": "FOUND",
+      "value": "San Francisco, CA",
+      "evidence": "Email: jane.doe@example.com | Phone: 555-0199 | Location: San Francisco, CA",
+      "source_section": "UNMAPPED"
+    },
+    {
+      "field_id": "SKILLS-LIST",
+      "category": "Skills",
+      "status": "FOUND",
+      "value": "Languages: Python, Javascript, SQL, Go, Frameworks & Tools: React, FastAPI, Docker, Git",
+      "evidence": "=== Skills ===\n\nLanguages: Python, Javascript, SQL, Go\nFrameworks & Tools: React, FastAPI, Docker, Git",
+      "source_section": "SKILLS"
+    },
+    {
+      "field_id": "CERTIFICATIONS-LIST",
+      "category": "Certifications",
+      "status": "FOUND",
+      "value": "AWS Certified Solutions Architect (2023), Certified ScrumMaster (CSM) (2022)",
+      "evidence": "=== Certifications ===\n\nAWS Certified Solutions Architect (2023)\nCertified ScrumMaster (CSM) (2022)",
+      "source_section": "CERTIFICATIONS"
+    },
+    {
+      "field_id": "PROJECTS-LIST",
+      "category": "Projects",
+      "status": "FOUND",
+      "value": "TaskFlow Manager (Personal Project) (2023), Built a collaborative task manager with real-time updates using React, Go, and PostgreSQL. Implemented JWT authentication and Dockerized the entire application.",
+      "evidence": "=== Projects ===\n\nTaskFlow Manager (Personal Project) (2023)\nBuilt a collaborative task manager with real-time updates using React, Go, and PostgreSQL. Implemented JWT authentication and Dockerized the entire application.",
+      "source_section": "PROJECTS"
+    }
+  ],
+  "fit_report": [
+    {
+      "requirement": "Academic degree in Computer Science or related field",
+      "match_status": "MATCHED",
+      "explanation": "Matched keyword 'degree' in candidate's HIGHEST-DEGREE: \"Master's degree (Grad: 2022)\".",
+      "evidence_ref": "HIGHEST-DEGREE",
+      "confidence": "high"
+    },
+    {
+      "requirement": "Professional experience in software development",
+      "match_status": "MISSING",
+      "explanation": "Keyword 'experience' was not found in candidate's RECENT-JOB.",
+      "evidence_ref": "RECENT-JOB",
+      "confidence": "medium"
+    },
+    {
+      "requirement": "Database design and SQL queries (Postgres/MySQL)",
+      "match_status": "MATCHED",
+      "explanation": "Matched keyword 'sql' in candidate's SKILLS-LIST: \"Languages: Python, Javascript, SQL, Go, Frameworks & Tools: React, FastAPI, Docker, Git\".",
+      "evidence_ref": "SKILLS-LIST",
+      "confidence": "high"
+    },
+    {
+      "requirement": "Experience building web interfaces with React",
+      "match_status": "MATCHED",
+      "explanation": "Matched keyword 'react' in candidate's SKILLS-LIST: \"Languages: Python, Javascript, SQL, Go, Frameworks & Tools: React, FastAPI, Docker, Git\".",
+      "evidence_ref": "SKILLS-LIST",
+      "confidence": "high"
+    },
+    {
+      "requirement": "Proficiency in Python programming language",
+      "match_status": "MATCHED",
+      "explanation": "Matched keyword 'python' in candidate's SKILLS-LIST: \"Languages: Python, Javascript, SQL, Go, Frameworks & Tools: React, FastAPI, Docker, Git\".",
+      "evidence_ref": "SKILLS-LIST",
+      "confidence": "high"
+    }
+  ]
+}
